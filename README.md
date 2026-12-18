@@ -52,9 +52,8 @@ Le statut d'étudiant salarié (Sujets 1 et 2) opère comme un **filtre psycholo
 
 ## 📂 Structure du Repository
 
-* `data/` : Retranscriptions anonymisées des 5 entretiens (Sujets 1 à 5).
-* `Script/` : Grille d'entretien semi-directif (25 questions, 5 thèmes).
-* `Rapport_complet.pdf` : Rapport détaillé incluant cadre théorique, résultats et discussion.
+* `doc/` : Rapport complet (PDF) incluant le cadre théorique, la grille d'entretien, les résultats et la discussion.
+* Les retranscriptions des entretiens ne sont pas publiées, afin de préserver la confidentialité des participants.
 
 ---
 
